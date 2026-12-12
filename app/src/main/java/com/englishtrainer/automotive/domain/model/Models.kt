@@ -41,11 +41,11 @@ fun plainSession(type: String): String = when (type) {
     else -> type
 }
 
-fun plainDomain(tag: String): String = when (tag) {
-    "MCU" -> "マイコン"
-    "SoC" -> "チップ"
-    "PHY" -> "信号の通り道"
-    "AUTOSAR" -> "AUTOSAR"
+fun plainDomain(tag: String): String = when (tag.lowercase()) {
+    "mcu" -> "MCU"
+    "soc" -> "SoC"
+    "phy" -> "PHY"
+    "autosar" -> "AUTOSAR"
     else -> tag
 }
 

@@ -237,7 +237,7 @@ fun FilterAction(
                         )
                     }
                 }
-                Text("話題", style = MaterialTheme.typography.titleMedium)
+                Text("技術領域", style = MaterialTheme.typography.titleMedium)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     FilterChip(selected = domain.isNullOrBlank(), onClick = { onDomain(null) }, label = { Text("すべて") })
                     DomainTags.all.forEach { tag ->

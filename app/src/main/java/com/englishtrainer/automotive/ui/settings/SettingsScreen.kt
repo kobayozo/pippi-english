@@ -91,7 +91,7 @@ fun SettingsScreen(
             }
         }
         SoftCard {
-            Text("よく練習する話題", style = MaterialTheme.typography.titleLarge)
+            Text("よく練習する技術領域", style = MaterialTheme.typography.titleLarge)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 FilterChip(selected = state.preferredDomain.isBlank(), onClick = { viewModel.saveDomain(null) }, label = { Text("指定なし") })
                 viewModel.domains.forEach { domain ->
