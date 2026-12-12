@@ -1,0 +1,1809 @@
+{
+  "chunks": [
+    {
+      "id": "chunk_technical_meeting_01",
+      "english": "From an RF perspective, the interference margin looks tight.",
+      "japanese": "RFの観点では干渉マージンが厳しいです。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_technical_meeting_02",
+      "english": "What's the end-to-end latency budget for this use case?",
+      "japanese": "このユースケースのE2Eレイテンシ予算は何ですか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_technical_meeting_03",
+      "english": "I'd like to raise a concern about interrupt latency on the MCU.",
+      "japanese": "MCUの割込みレイテンシについて懸念があります。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "CHALLENGE"
+    },
+    {
+      "id": "chunk_technical_meeting_04",
+      "english": "Can we align on the thermal envelope for the SoC under peak load?",
+      "japanese": "ピーク負荷時のSoC熱エンベロープを揃えられますか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "PROPOSE"
+    },
+    {
+      "id": "chunk_technical_meeting_05",
+      "english": "If we keep the current DMA configuration, we may miss the deadline.",
+      "japanese": "現状のDMA設定だと期限を逃す可能性があります。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "CHALLENGE"
+    },
+    {
+      "id": "chunk_technical_meeting_06",
+      "english": "Let's park the diagnostics topic and close the timing first.",
+      "japanese": "診断は一旦保留して、まずタイミングを閉じましょう。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "TIME_BOX"
+    },
+    {
+      "id": "chunk_technical_meeting_07",
+      "english": "From the AUTOSAR COM perspective, the PDU mapping needs revisiting.",
+      "japanese": "AUTOSAR COMの観点ではPDUマッピングの見直しが必要です。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "PROPOSE"
+    },
+    {
+      "id": "chunk_technical_meeting_08",
+      "english": "Could you walk us through the boot sequence dependencies?",
+      "japanese": "ブートシーケンスの依存関係を説明してもらえますか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_technical_meeting_09",
+      "english": "We should quantify packet error rate under congestion.",
+      "japanese": "輻輳時のパケットエラー率を定量化すべきです。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "PROPOSE"
+    },
+    {
+      "id": "chunk_technical_meeting_10",
+      "english": "I agree with the direction, with one caveat on functional safety.",
+      "japanese": "方向性には賛成ですが、機能安全に一点留保があります。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [],
+      "move": "AGREE_WITH_CAVEAT"
+    },
+    {
+      "id": "chunk_technical_meeting_11",
+      "english": "Is the watchdog recovery path covered in the FMEA?",
+      "japanese": "ウォッチドッグ復旧経路はFMEAに含まれていますか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_technical_meeting_12",
+      "english": "Let's separate the PHY issue from the stack scheduling issue.",
+      "japanese": "PHYの問題とスタックのスケジューリング問題を分けましょう。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "PHY",
+        "AUTOSAR"
+      ],
+      "move": "TIME_BOX"
+    },
+    {
+      "id": "chunk_standardization_01",
+      "english": "I support Option B with one caveat on backward compatibility.",
+      "japanese": "後方互換に一点留保つきでOption Bを支持します。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "move": "AGREE_WITH_CAVEAT"
+    },
+    {
+      "id": "chunk_standardization_02",
+      "english": "Could we park this for liaison with the RAN group?",
+      "japanese": "RANグループへのリエゾン用に一旦保留できますか？",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "move": "TIME_BOX"
+    },
+    {
+      "id": "chunk_standardization_03",
+      "english": "The normative text is ambiguous regarding the measurement condition.",
+      "japanese": "測定条件に関する規定文が曖昧です。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_standardization_04",
+      "english": "I'd like to propose an informative annex for implementation notes.",
+      "japanese": "実装ノート用の参考附属書を提案したいです。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "PROPOSE"
+    },
+    {
+      "id": "chunk_standardization_05",
+      "english": "We object to making this mandatory without interoperability evidence.",
+      "japanese": "相互運用の証拠なしに必須化することに反対します。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "move": "CHALLENGE"
+    },
+    {
+      "id": "chunk_standardization_06",
+      "english": "Can we align terminology with the existing ISO definition?",
+      "japanese": "既存のISO定義と用語を揃えられますか？",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_standardization_07",
+      "english": "Please clarify whether this applies to Classic or Adaptive AUTOSAR.",
+      "japanese": "ClassicとAdaptiveのどちらに適用か明確にしてください。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_standardization_08",
+      "english": "I suggest we add a shall statement for the minimum TX power.",
+      "japanese": "最小TX電力のshall文追加を提案します。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "PROPOSE"
+    },
+    {
+      "id": "chunk_standardization_09",
+      "english": "The current draft conflicts with the earlier contribution on latency.",
+      "japanese": "現行ドラフトは以前のレイテンシ寄稿と矛盾しています。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "move": "CHALLENGE"
+    },
+    {
+      "id": "chunk_standardization_10",
+      "english": "Let's capture this as a change request with clear acceptance criteria.",
+      "japanese": "明確な受入基準付きの変更要求として記録しましょう。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "move": "PROPOSE"
+    },
+    {
+      "id": "chunk_standardization_11",
+      "english": "Is this intended as a profile or a core requirement?",
+      "japanese": "これはプロファイル想定ですか、コア要件ですか？",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_standardization_12",
+      "english": "We can live with Option A if the editor notes the open issue.",
+      "japanese": "編集者が未決事項を注記するならOption Aでも構いません。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "move": "AGREE_WITH_CAVEAT"
+    },
+    {
+      "id": "chunk_conference_01",
+      "english": "The key takeaway is the measured latency under urban congestion.",
+      "japanese": "要点は都市部輻輳下で測定したレイテンシです。",
+      "lane": "CONFERENCE",
+      "domainTags": [],
+      "move": "VALUE_PITCH"
+    },
+    {
+      "id": "chunk_conference_02",
+      "english": "That's outside this slide, but briefly: we used on-device profiling.",
+      "japanese": "本スライド外ですが簡潔に言うと、端末内プロファイリングを使いました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "SoC",
+        "MCU"
+      ],
+      "move": "QA_DEFLECT"
+    },
+    {
+      "id": "chunk_conference_03",
+      "english": "Thank you for the question. We validated this on two PHY boards.",
+      "japanese": "ご質問ありがとうございます。2種のPHYボードで検証しました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_conference_04",
+      "english": "Due to time, I'll skip the appendix and jump to results.",
+      "japanese": "時間の都合で付録を飛ばし、結果に進みます。",
+      "lane": "CONFERENCE",
+      "domainTags": [],
+      "move": "TIME_BOX"
+    },
+    {
+      "id": "chunk_conference_05",
+      "english": "Our contribution focuses on AUTOSAR integration effort, not the RF front-end.",
+      "japanese": "本発表はRFフロントエンドではなくAUTOSAR統合工数に焦点があります。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_conference_06",
+      "english": "I don't have the exact number here, but I can follow up after the session.",
+      "japanese": "正確な数値は手元にありませんが、会後にフォローします。",
+      "lane": "CONFERENCE",
+      "domainTags": [],
+      "move": "QA_DEFLECT"
+    },
+    {
+      "id": "chunk_conference_07",
+      "english": "Compared with prior art, we reduce interrupt jitter by about 30%.",
+      "japanese": "先行研究と比べ割込みジッタを約30%削減しました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "VALUE_PITCH"
+    },
+    {
+      "id": "chunk_conference_08",
+      "english": "The limitation of this study is the single-antenna configuration.",
+      "japanese": "本研究の限界はシングルアンテナ構成である点です。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_conference_09",
+      "english": "I'd welcome offline discussion on the scheduling policy.",
+      "japanese": "スケジューリング方針はオフラインで議論できれば幸いです。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "NEXT_STEP_CLOSE"
+    },
+    {
+      "id": "chunk_conference_10",
+      "english": "Let me rephrase the claim more carefully.",
+      "japanese": "主張をもう少し慎重に言い直します。",
+      "lane": "CONFERENCE",
+      "domainTags": [],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_conference_11",
+      "english": "We will release the dataset after internal clearance.",
+      "japanese": "社内クリアランス後にデータセットを公開します。",
+      "lane": "CONFERENCE",
+      "domainTags": [],
+      "move": "NEXT_STEP_CLOSE"
+    },
+    {
+      "id": "chunk_conference_12",
+      "english": "Great question. The SoC thermal throttle did affect the long runs.",
+      "japanese": "良い質問です。長時間走行ではSoC熱スロットルの影響がありました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_vendor_spec_01",
+      "english": "Could you clarify the timing constraint on the SPI chip-select setup?",
+      "japanese": "SPIチップセレクトのセットアップ時間制約を明確にできますか？",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_vendor_spec_02",
+      "english": "We need a firm commitment on sample availability in Q2.",
+      "japanese": "Q2のサンプル供給について確約が必要です。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "VENDOR_REQUEST"
+    },
+    {
+      "id": "chunk_vendor_spec_03",
+      "english": "The datasheet is ambiguous on RX sensitivity at 85C.",
+      "japanese": "85℃時のRX感度についてデータシートが曖昧です。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_vendor_spec_04",
+      "english": "Is this ERRATA applicable to the AA silicon we currently have?",
+      "japanese": "このERRATAは現行AAシリコンに適用されますか？",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC",
+        "MCU"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_vendor_spec_05",
+      "english": "Please confirm min/typ/max for interrupt latency with DMA active.",
+      "japanese": "DMA動作時の割込みレイテンシのmin/typ/maxを確認してください。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_vendor_spec_06",
+      "english": "We require written guidance for AUTOSAR Complex Driver boundaries.",
+      "japanese": "AUTOSAR Complex Driver境界の文書化された指針が必要です。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "VENDOR_REQUEST"
+    },
+    {
+      "id": "chunk_vendor_spec_07",
+      "english": "Can you share the test conditions behind the TX power figure?",
+      "japanese": "TX電力値の背景にある試験条件を共有できますか？",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_vendor_spec_08",
+      "english": "We need an alternative part recommendation if lead time slips.",
+      "japanese": "リードタイムがずれた場合の代替品推奨が必要です。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "VENDOR_REQUEST"
+    },
+    {
+      "id": "chunk_vendor_spec_09",
+      "english": "Does the watchdog support windowed mode in stop mode?",
+      "japanese": "ストップモードでウォッチドッグのウィンドウモードは使えますか？",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_vendor_spec_10",
+      "english": "Please provide a timeline for the next silicon stepping.",
+      "japanese": "次のシリコンステッピングの日程を提示してください。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "VENDOR_REQUEST"
+    },
+    {
+      "id": "chunk_vendor_spec_11",
+      "english": "Is coexistence with Wi-Fi 6 validated, or only simulated?",
+      "japanese": "Wi-Fi 6共存は実測ですか、シミュレーションのみですか？",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "SPEC_PROBE"
+    },
+    {
+      "id": "chunk_vendor_spec_12",
+      "english": "We need the safety manual section covering diagnostic coverage.",
+      "japanese": "診断カバレッジを扱うセーフティマニュアル節が必要です。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "VENDOR_REQUEST"
+    },
+    {
+      "id": "chunk_oem_customer_01",
+      "english": "If I understand correctly, your priority is deterministic latency.",
+      "japanese": "理解が正しければ、優先事項は決定的レイテンシです。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [],
+      "move": "CLARIFY"
+    },
+    {
+      "id": "chunk_oem_customer_02",
+      "english": "The value for your architecture is fewer ECU crossings.",
+      "japanese": "御社アーキへの価値はECUまたぎの削減です。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "SoC",
+        "AUTOSAR"
+      ],
+      "move": "VALUE_PITCH"
+    },
+    {
+      "id": "chunk_oem_customer_03",
+      "english": "Compared with Option A, we reduce integration effort by one BSW layer.",
+      "japanese": "Option Aと比べBSW層を一つ減らし統合工数を下げます。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "VALUE_PITCH"
+    },
+    {
+      "id": "chunk_oem_customer_04",
+      "english": "I hear the cost concern. The BOM delta is offset by validation savings.",
+      "japanese": "コスト懸念は理解します。BOM差分は検証コスト削減で相殺されます。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [],
+      "move": "OBJECTION_HANDLE"
+    },
+    {
+      "id": "chunk_oem_customer_05",
+      "english": "We can start with a two-month PoC on one vehicle platform.",
+      "japanese": "車両1プラットフォームで2か月のPoCから始められます。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [],
+      "move": "NEXT_STEP_CLOSE"
+    },
+    {
+      "id": "chunk_oem_customer_06",
+      "english": "Regarding ASIL, we propose ASIL-B for the communication path.",
+      "japanese": "ASILについては通信経路をASIL-Bで提案します。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "move": "VALUE_PITCH"
+    },
+    {
+      "id": "chunk_oem_customer_07",
+      "english": "Supply risk is mitigated by dual-source on the PHY.",
+      "japanese": "供給リスクはPHYのデュアルソースで緩和します。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "OBJECTION_HANDLE"
+    },
+    {
+      "id": "chunk_oem_customer_08",
+      "english": "Your current MCU headroom may be insufficient under peak V2X load.",
+      "japanese": "現行MCUの余力はピークV2X負荷では不足する可能性があります。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "MCU"
+      ],
+      "move": "CHALLENGE"
+    },
+    {
+      "id": "chunk_oem_customer_09",
+      "english": "Let's agree on acceptance criteria before we scope the SoW.",
+      "japanese": "SoWを切る前に受入基準を合意しましょう。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [],
+      "move": "NEXT_STEP_CLOSE"
+    },
+    {
+      "id": "chunk_oem_customer_10",
+      "english": "We can map this onto your existing Adaptive AUTOSAR partition.",
+      "japanese": "既存のAdaptive AUTOSARパーティションに載せられます。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "AUTOSAR",
+        "SoC"
+      ],
+      "move": "VALUE_PITCH"
+    },
+    {
+      "id": "chunk_oem_customer_11",
+      "english": "If schedule is the blocker, we can phase RF certification later.",
+      "japanese": "日程が障壁ならRF認証は後工程にフェーズ分けできます。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "PHY"
+      ],
+      "move": "OBJECTION_HANDLE"
+    },
+    {
+      "id": "chunk_oem_customer_12",
+      "english": "The next step is a joint architecture workshop next week.",
+      "japanese": "次のステップは来週の共同アーキワークショップです。",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "SoC"
+      ],
+      "move": "NEXT_STEP_CLOSE"
+    }
+  ],
+  "shadowing": [
+    {
+      "id": "shadow_01",
+      "text": "From an RF perspective, the interference margin looks tight.",
+      "japanese": "RFの観点では干渉マージンが厳しいです。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "PHY"
+      ]
+    },
+    {
+      "id": "shadow_02",
+      "text": "What's the end-to-end latency budget for this use case?",
+      "japanese": "このユースケースのE2Eレイテンシ予算は何ですか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_03",
+      "text": "I'd like to raise a concern about interrupt latency on the MCU.",
+      "japanese": "MCUの割込みレイテンシについて懸念があります。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU"
+      ]
+    },
+    {
+      "id": "shadow_04",
+      "text": "Can we align on the thermal envelope for the SoC under peak load?",
+      "japanese": "ピーク負荷時のSoC熱エンベロープを揃えられますか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "SoC"
+      ]
+    },
+    {
+      "id": "shadow_05",
+      "text": "If we keep the current DMA configuration, we may miss the deadline.",
+      "japanese": "現状のDMA設定だと期限を逃す可能性があります。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU"
+      ]
+    },
+    {
+      "id": "shadow_06",
+      "text": "Let's park the diagnostics topic and close the timing first.",
+      "japanese": "診断は一旦保留して、まずタイミングを閉じましょう。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "AUTOSAR"
+      ]
+    },
+    {
+      "id": "shadow_07",
+      "text": "From the AUTOSAR COM perspective, the PDU mapping needs revisiting.",
+      "japanese": "AUTOSAR COMの観点ではPDUマッピングの見直しが必要です。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "AUTOSAR"
+      ]
+    },
+    {
+      "id": "shadow_08",
+      "text": "Could you walk us through the boot sequence dependencies?",
+      "japanese": "ブートシーケンスの依存関係を説明してもらえますか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "SoC"
+      ]
+    },
+    {
+      "id": "shadow_09",
+      "text": "We should quantify packet error rate under congestion.",
+      "japanese": "輻輳時のパケットエラー率を定量化すべきです。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "PHY"
+      ]
+    },
+    {
+      "id": "shadow_10",
+      "text": "I agree with the direction, with one caveat on functional safety.",
+      "japanese": "方向性には賛成ですが、機能安全に一点留保があります。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_11",
+      "text": "Is the watchdog recovery path covered in the FMEA?",
+      "japanese": "ウォッチドッグ復旧経路はFMEAに含まれていますか？",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU"
+      ]
+    },
+    {
+      "id": "shadow_12",
+      "text": "Let's separate the PHY issue from the stack scheduling issue.",
+      "japanese": "PHYの問題とスタックのスケジューリング問題を分けましょう。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "PHY",
+        "AUTOSAR"
+      ]
+    },
+    {
+      "id": "shadow_13",
+      "text": "I support Option B with one caveat on backward compatibility.",
+      "japanese": "後方互換に一点留保つきでOption Bを支持します。",
+      "lane": "STANDARDIZATION",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_14",
+      "text": "Could we park this for liaison with the RAN group?",
+      "japanese": "RANグループへのリエゾン用に一旦保留できますか？",
+      "lane": "STANDARDIZATION",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_15",
+      "text": "The normative text is ambiguous regarding the measurement condition.",
+      "japanese": "測定条件に関する規定文が曖昧です。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "PHY"
+      ]
+    },
+    {
+      "id": "shadow_16",
+      "text": "I'd like to propose an informative annex for implementation notes.",
+      "japanese": "実装ノート用の参考附属書を提案したいです。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "AUTOSAR"
+      ]
+    },
+    {
+      "id": "shadow_17",
+      "text": "We object to making this mandatory without interoperability evidence.",
+      "japanese": "相互運用の証拠なしに必須化することに反対します。",
+      "lane": "STANDARDIZATION",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_18",
+      "text": "Can we align terminology with the existing ISO definition?",
+      "japanese": "既存のISO定義と用語を揃えられますか？",
+      "lane": "STANDARDIZATION",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_19",
+      "text": "Please clarify whether this applies to Classic or Adaptive AUTOSAR.",
+      "japanese": "ClassicとAdaptiveのどちらに適用か明確にしてください。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "AUTOSAR"
+      ]
+    },
+    {
+      "id": "shadow_20",
+      "text": "I suggest we add a shall statement for the minimum TX power.",
+      "japanese": "最小TX電力のshall文追加を提案します。",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "PHY"
+      ]
+    },
+    {
+      "id": "shadow_21",
+      "text": "The current draft conflicts with the earlier contribution on latency.",
+      "japanese": "現行ドラフトは以前のレイテンシ寄稿と矛盾しています。",
+      "lane": "STANDARDIZATION",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_22",
+      "text": "Let's capture this as a change request with clear acceptance criteria.",
+      "japanese": "明確な受入基準付きの変更要求として記録しましょう。",
+      "lane": "STANDARDIZATION",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_23",
+      "text": "Is this intended as a profile or a core requirement?",
+      "japanese": "これはプロファイル想定ですか、コア要件ですか？",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "SoC"
+      ]
+    },
+    {
+      "id": "shadow_24",
+      "text": "We can live with Option A if the editor notes the open issue.",
+      "japanese": "編集者が未決事項を注記するならOption Aでも構いません。",
+      "lane": "STANDARDIZATION",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_25",
+      "text": "The key takeaway is the measured latency under urban congestion.",
+      "japanese": "要点は都市部輻輳下で測定したレイテンシです。",
+      "lane": "CONFERENCE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_26",
+      "text": "That's outside this slide, but briefly: we used on-device profiling.",
+      "japanese": "本スライド外ですが簡潔に言うと、端末内プロファイリングを使いました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "SoC",
+        "MCU"
+      ]
+    },
+    {
+      "id": "shadow_27",
+      "text": "Thank you for the question. We validated this on two PHY boards.",
+      "japanese": "ご質問ありがとうございます。2種のPHYボードで検証しました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "PHY"
+      ]
+    },
+    {
+      "id": "shadow_28",
+      "text": "Due to time, I'll skip the appendix and jump to results.",
+      "japanese": "時間の都合で付録を飛ばし、結果に進みます。",
+      "lane": "CONFERENCE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_29",
+      "text": "Our contribution focuses on AUTOSAR integration effort, not the RF front-end.",
+      "japanese": "本発表はRFフロントエンドではなくAUTOSAR統合工数に焦点があります。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "AUTOSAR"
+      ]
+    },
+    {
+      "id": "shadow_30",
+      "text": "I don't have the exact number here, but I can follow up after the session.",
+      "japanese": "正確な数値は手元にありませんが、会後にフォローします。",
+      "lane": "CONFERENCE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_31",
+      "text": "Compared with prior art, we reduce interrupt jitter by about 30%.",
+      "japanese": "先行研究と比べ割込みジッタを約30%削減しました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "MCU"
+      ]
+    },
+    {
+      "id": "shadow_32",
+      "text": "The limitation of this study is the single-antenna configuration.",
+      "japanese": "本研究の限界はシングルアンテナ構成である点です。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "PHY"
+      ]
+    },
+    {
+      "id": "shadow_33",
+      "text": "I'd welcome offline discussion on the scheduling policy.",
+      "japanese": "スケジューリング方針はオフラインで議論できれば幸いです。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "AUTOSAR"
+      ]
+    },
+    {
+      "id": "shadow_34",
+      "text": "Let me rephrase the claim more carefully.",
+      "japanese": "主張をもう少し慎重に言い直します。",
+      "lane": "CONFERENCE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_35",
+      "text": "We will release the dataset after internal clearance.",
+      "japanese": "社内クリアランス後にデータセットを公開します。",
+      "lane": "CONFERENCE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_36",
+      "text": "Great question. The SoC thermal throttle did affect the long runs.",
+      "japanese": "良い質問です。長時間走行ではSoC熱スロットルの影響がありました。",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "SoC"
+      ]
+    },
+    {
+      "id": "shadow_37",
+      "text": "Could you clarify the timing constraint on the SPI chip-select setup?",
+      "japanese": "SPIチップセレクトのセットアップ時間制約を明確にできますか？",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "MCU"
+      ]
+    },
+    {
+      "id": "shadow_38",
+      "text": "We need a firm commitment on sample availability in Q2.",
+      "japanese": "Q2のサンプル供給について確約が必要です。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC"
+      ]
+    },
+    {
+      "id": "shadow_39",
+      "text": "The datasheet is ambiguous on RX sensitivity at 85C.",
+      "japanese": "85℃時のRX感度についてデータシートが曖昧です。",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "PHY"
+      ]
+    },
+    {
+      "id": "shadow_40",
+      "text": "Is this ERRATA applicable to the AA silicon we currently have?",
+      "japanese": "このERRATAは現行AAシリコンに適用されますか？",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC",
+        "MCU"
+      ]
+    },
+    {
+      "id": "shadow_41",
+      "text": "We should close the open issue before the next WG call.",
+      "japanese": "次のWGの前に、未決の課題を閉じましょう。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_42",
+      "text": "Let me restate the requirement in measurable terms.",
+      "japanese": "要件を、測れる形でもう一度言います。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_43",
+      "text": "Please correct me if I misunderstood the constraint.",
+      "japanese": "制約の理解が違っていたら、直してください。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_44",
+      "text": "I'll take an action to provide the measurement data.",
+      "japanese": "測定データを出す作業を、こちらで引き受けます。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_45",
+      "text": "This impacts both the PHY calibration and the stack timing.",
+      "japanese": "これはPHYの較正と、スタックのタイミングの両方に影響します。",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_work_01",
+      "text": "Want to grab lunch after stand-up?",
+      "japanese": "朝会のあと、一緒に昼ごはんに行かない？",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_work_02",
+      "text": "Could you spare ten minutes to look at this slide before the meeting?",
+      "japanese": "会議の前に、このスライドを10分だけ見てもらえますか？",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_work_03",
+      "text": "I'm blocked on the build. Do you have a minute?",
+      "japanese": "ビルドで止まっています。少し時間ありますか？",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_work_04",
+      "text": "I'll send the notes right after lunch.",
+      "japanese": "昼の直後に、メモを送ります。",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_life_01",
+      "text": "Could you say that again a little more slowly?",
+      "japanese": "もう少しゆっくり、もう一度言ってもらえますか？",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_life_02",
+      "text": "I'm looking for the station. Is it far on foot?",
+      "japanese": "駅を探しています。歩いて遠いですか？",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_life_03",
+      "text": "The heater in my room isn't working.",
+      "japanese": "部屋の暖房が動いていません。",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_life_04",
+      "text": "Could I have this without ice, please?",
+      "japanese": "氷なしでお願いできますか？",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_priv_01",
+      "text": "Do you want to go for a hike this Saturday if the weather holds?",
+      "japanese": "天気がもてば、今週の土曜にハイキングに行かない？",
+      "lane": "PRIVATE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_priv_02",
+      "text": "I've been taking photos on weekends. Want to see a few?",
+      "japanese": "週末に写真を撮っています。何枚か見る？",
+      "lane": "PRIVATE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_priv_03",
+      "text": "I can't make Saturday, but Sunday afternoon works for me.",
+      "japanese": "土曜は難しいです。日曜の午後なら大丈夫です。",
+      "lane": "PRIVATE",
+      "domainTags": []
+    },
+    {
+      "id": "shadow_priv_04",
+      "text": "This book is light, but the ending stayed with me.",
+      "japanese": "この本は軽いのに、結末が残りました。",
+      "lane": "PRIVATE",
+      "domainTags": []
+    }
+  ],
+  "drills": [
+    {
+      "id": "drill_01",
+      "situationJa": "進捗会議で相手が楽観的なレイテンシを主張している。",
+      "promptEn": "Push back using MCU interrupt and PHY delay.",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU",
+        "PHY"
+      ],
+      "expectedMove": "CHALLENGE",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I'd like to raise a concern about interrupt latency and PHY delay under peak load.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "ピーク負荷のときの割り込み遅延とPHY遅延について、懸念を出したいです。",
+          "whyJa": "定番です。I'd like to raise a concern は、相手の数字を頭ごなしに否定せず、懸念として切り出す型です。under peak load で、常にダメだとは言わず、ピークのときに限れます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "The latency budget seems optimistic given MCU interrupt and PHY delay.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "MCUの割り込みとPHY遅延を考えると、その遅延予算は楽観的に見えます。",
+          "whyJa": "通例です。seems optimistic は、見積もりが甘すぎる、を柔らかく言う定番です。given の後ろに、そう判断した根拠を置きます。"
+        }
+      ]
+    },
+    {
+      "id": "drill_02",
+      "situationJa": "熱問題とスケジューリング問題が混線している。",
+      "promptEn": "Separate topics and propose an order.",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "SoC",
+        "AUTOSAR"
+      ],
+      "expectedMove": "TIME_BOX",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "Could we separate the thermal topic from scheduling and close thermal first?",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "熱の話題とスケジューリングを分けて、先に熱を閉じてよいですか？",
+          "whyJa": "定番です。Could we separate は、混ざった議題を分ける提案です。Could we は命令ではないので、会議の途中で先に言えます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Let's split thermal and scheduling, then time-box thermal.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "熱とスケジューリングを分けて、熱は時間を区切って閉じましょう。",
+          "whyJa": "通例です。time-box は、議論に制限時間を付けてその場で終える会議の定番語です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_03",
+      "situationJa": "Option B必須化の提案が出た。",
+      "promptEn": "Support with a caveat or object constructively.",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "expectedMove": "AGREE_WITH_CAVEAT",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I can support Option B with one caveat on interoperability evidence.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "Option Bは支持できます。ただし、相互運用の根拠については一つ条件があります。",
+          "whyJa": "定番です。with one caveat は、賛成したうえで留保を一つだけ残す型です。反対ではなく、条件付きの支持だと伝わります。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "We can support Option B, with a caveat on the interoperability data.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "相互運用のデータに一つ条件を付けて、Option Bを支持できます。",
+          "whyJa": "定番です。with a caveat on の後ろに、留保の中身を置きます。支持と条件を同じ文に入れるので、賛成だけが記録されるのを防げます。"
+        }
+      ]
+    },
+    {
+      "id": "drill_04",
+      "situationJa": "測定条件の規定が曖昧。",
+      "promptEn": "Probe the normative text.",
+      "lane": "STANDARDIZATION",
+      "domainTags": [
+        "PHY"
+      ],
+      "expectedMove": "SPEC_PROBE",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "The normative text is ambiguous regarding the measurement condition. Could we clarify it?",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "測定条件について、規格本文が曖昧です。明確にできますか？",
+          "whyJa": "定番です。normative text は、守らなければならない規格本文です。曖昧な箇所を regarding の後ろに置いてから、確認を求めます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "The measurement condition in the draft is ambiguous. Please clarify.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "草案の測定条件が曖昧です。明確にしてください。",
+          "whyJa": "通例です。Please clarify は、仕様の穴を指摘した直後に相手の行動を求める短い定番です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_05",
+      "situationJa": "発表時間を超過しそう。",
+      "promptEn": "Skip appendix and hit results.",
+      "lane": "CONFERENCE",
+      "domainTags": [],
+      "expectedMove": "TIME_BOX",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "Due to time, I'll skip the appendix and jump to the results.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "時間の都合で、付録は飛ばして結果に進みます。",
+          "whyJa": "定番です。Due to time, I'll skip A and jump to B は、発表が押したときの宣言です。謝って終わらせず、次に何を話すかを自分で切ります。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "I'll skip the appendix and go to results.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "付録は飛ばして、結果に行きます。",
+          "whyJa": "通例です。skip A and go to B は、同じ宣言の短い形です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_06",
+      "situationJa": "詳細データを即答できない質問が来た。",
+      "promptEn": "Deflect politely and offer follow-up.",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "SoC"
+      ],
+      "expectedMove": "QA_DEFLECT",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I don't have the exact number here, but I can follow up after the session.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "正確な数値は今ここにありません。セッションのあとで追ってお送りします。",
+          "whyJa": "定番です。I don't have the exact number here, but I can follow up は、即答できない質問の型です。その場で数字を作らず、いつ返すかを言います。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "I don't have the exact figure now; I'll follow up offline.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "正確な値は今ありません。後で個別に返します。",
+          "whyJa": "通例です。I'll follow up offline は、会場の質疑を打ち切って個別対応に回す定番です。offline は、この場の外で、という意味です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_07",
+      "situationJa": "データシートの85C感度が不明。",
+      "promptEn": "Ask for conditions and guarantee.",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "PHY"
+      ],
+      "expectedMove": "SPEC_PROBE",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "The datasheet is ambiguous on RX sensitivity at 85C. What is guaranteed?",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "85℃のRX感度について、データシートが曖昧です。保証される値は何ですか？",
+          "whyJa": "定番です。What is guaranteed? は、曖昧な表を、典型値ではなく保証値があるか、に変換する質問です。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "RX sensitivity at 85C is unclear. What do you guarantee?",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "85℃のRX感度が不明です。何を保証しますか？",
+          "whyJa": "通例です。What do you guarantee? は、相手に保証の有無を言わせる短い定番です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_08",
+      "situationJa": "Q2サンプルが必要。",
+      "promptEn": "Request a firm commitment.",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC"
+      ],
+      "expectedMove": "VENDOR_REQUEST",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "We need a firm commitment on sample availability in Q2.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "Q2のサンプル供給について、確約が必要です。",
+          "whyJa": "定番です。a firm commitment は、見込みではなく確約を求める型です。firm があるので、口頭の予定と区別されます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Please commit to Q2 sample availability.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "Q2のサンプル供給を確約してください。",
+          "whyJa": "通例です。Please commit to は、確約してほしい対象を後ろに置く短い依頼です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_09",
+      "situationJa": "Complex Driver境界の文書が欲しい。",
+      "promptEn": "Request AUTOSAR guidance.",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "expectedMove": "VENDOR_REQUEST",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "We require written guidance for AUTOSAR Complex Driver boundaries.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "AUTOSARのComplex Driverの境界について、文書での案内が必要です。",
+          "whyJa": "定番です。written guidance は、口頭説明では受け取らず文書を求める型です。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Please provide written AUTOSAR Complex Driver boundary guidance.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "AUTOSARのComplex Driverの境界について、文書で案内してください。",
+          "whyJa": "通例です。Please provide written ... guidance は、依頼の動詞を provide に置いた短い形です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_10",
+      "situationJa": "ERRATA適用範囲が不明。",
+      "promptEn": "Probe silicon applicability.",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "MCU",
+        "SoC"
+      ],
+      "expectedMove": "SPEC_PROBE",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "Is this ERRATA applicable to the AA silicon we currently have?",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "このERRATAは、今あるAAシリコンに適用されますか？",
+          "whyJa": "定番です。Is this applicable to は、不具合がどの版に効くかを聞く型です。we currently have で、将来版ではなく手元の版に限れます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Does this ERRATA apply to our AA silicon?",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "このERRATAは、うちのAAシリコンに適用されますか？",
+          "whyJa": "通例です。Does this apply to は、applicable と同じ質問の短い形です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_11",
+      "situationJa": "OEMに構成提案を説明する。",
+      "promptEn": "Pitch value clearly.",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "SoC"
+      ],
+      "expectedMove": "VALUE_PITCH",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "The value for your architecture is fewer ECU crossings and more deterministic latency.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "そちらの構成にとっての価値は、ECUをまたぐ回数が減り、遅延がより決定的になることです。",
+          "whyJa": "定番です。The value for your architecture is は、機能の自慢ではなく、相手の構成にとっての得を主語にする提案の型です。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "This reduces ECU crossings and improves deterministic latency.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "これでECUをまたぐ回数が減り、遅延がより決定的になります。",
+          "whyJa": "通例です。This reduces A and improves B は、提案の効果を二つ並べる短い型です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_12",
+      "situationJa": "コストが高いと言われた。",
+      "promptEn": "Handle the objection.",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [],
+      "expectedMove": "OBJECTION_HANDLE",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I hear the cost concern. The BOM delta is offset by validation savings.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "費用の懸念は受け取りました。部品費の増分は、検証の削減で相殺されます。",
+          "whyJa": "定番です。I hear the concern は、反論の前に相手の反対を一度受け止める型です。is offset by は、増えた費用が別の削減でつりあう、という通例です。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Cost is higher, but validation savings offset the BOM delta.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "費用は高いですが、検証の削減が部品費の増分を相殺します。",
+          "whyJa": "通例です。高い、を先に認めてから offset で相殺を言う型です。先に認めるので、言い訳に聞こえにくくなります。"
+        }
+      ]
+    },
+    {
+      "id": "drill_13",
+      "situationJa": "提案会議の終わりが曖昧。",
+      "promptEn": "Close with next steps.",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "SoC"
+      ],
+      "expectedMove": "NEXT_STEP_CLOSE",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "The next step is a joint architecture workshop next week with clear PoC criteria.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "次の一歩は、来週、PoCの合格条件をはっきりさせた合同の構成検討会です。",
+          "whyJa": "定番です。The next step is は、会議の終わりに次の行動を主語にする型です。感想ではなく、次の場と判定条件を置きます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Let's close with a workshop next week and PoC acceptance criteria.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "来週の検討会と、PoCの合格条件で閉じましょう。",
+          "whyJa": "通例です。Let's close with は、終わりの条件を with の後ろに置く締めの型です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_14",
+      "situationJa": "顧客課題の優先順位が不明。",
+      "promptEn": "Clarify the customer's priority.",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [],
+      "expectedMove": "CLARIFY",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "If I understand correctly, your priority is deterministic latency over peak throughput.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "理解が正しければ、ピークスループットより、遅れがぶれないことのほうが優先です。",
+          "whyJa": "定番です。If I understand correctly は、相手の優先をこちらの言葉で言い直して確認する型です。断定しないので、相手は yes か訂正だけで返せます。priority is A over B の over は「より優先して」で、後ろの peak throughput が優先しない側です。顧客課題が複数あるとき、空の What is your priority? より、候補を入れたこの形のほうが次の合意に進みます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Is deterministic latency your top priority versus peak throughput?",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "決定的な遅延は、ピークスループットと比べて最優先ですか？",
+          "whyJa": "定番です。top priority versus は、二つを並べてどちらが上かを聞く型です。versus の後ろが比較の相手です。over と同じ働きで、yes か no で返せます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Just to confirm, should we optimize for deterministic latency rather than peak throughput?",
+          "noteJa": "確認のもう一例",
+          "translationJa": "確認ですが、ピークスループットではなく、遅れがぶれないほうを優先してよいですか？",
+          "whyJa": "定番です。Just to confirm は、決める直前にもう一度優先を固定する前置きです。rather than は over や versus と同じで、優先しない側を後ろに置きます。顧客課題が複数あるとき、最適化の対象を一つに言える型です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_15",
+      "situationJa": "AUTOSAR COMのPDU割付が怪しい。",
+      "promptEn": "Propose revisiting mapping.",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "expectedMove": "PROPOSE",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "From the AUTOSAR COM perspective, I propose we revisit the PDU mapping.",
+          "noteJa": "丁寧で会議向き",
+          "translationJa": "AUTOSAR COMの観点では、PDUの割り当てを見直すことを提案します。",
+          "whyJa": "定番です。From the X perspective は、今どの観点で話しているかを先に宣言する型です。I propose we revisit は、割り当てを捨てると言わず、もう一度見ると提案する通例です。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "We should revisit the AUTOSAR COM PDU mapping.",
+          "noteJa": "簡潔で実務向き",
+          "translationJa": "AUTOSAR COMのPDU割り当ては、見直すべきです。",
+          "whyJa": "通例です。We should revisit は、やり直しを提案する短い型です。revisit は「捨てる」ではなく「もう一度割り当てを見る」です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_work_01",
+      "situationJa": "同僚が今夜も残ろうと誘っている。終電がある。",
+      "promptEn": "Stay a little, and leave with a handoff.",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": [],
+      "expectedMove": "AGREE_WITH_CAVEAT",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I can stay until six, and I'll write up the handoff before I leave.",
+          "noteJa": "",
+          "translationJa": "6時までは残れます。帰る前に引き継ぎを書いておきます。",
+          "whyJa": "定番です。I can stay until で、残れる時刻を先に置きます。handoff は引き継ぎです。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "I need to catch the train at six. I'll leave the notes on the desk.",
+          "noteJa": "",
+          "translationJa": "6時の電車に乗る必要があります。メモは机に残します。",
+          "whyJa": "通例です。need to catch は、遅れられない移動を短く言います。"
+        }
+      ]
+    },
+    {
+      "id": "drill_work_02",
+      "situationJa": "同僚の案には賛成だが、金曜のデモには間に合わない。",
+      "promptEn": "Agree, and name the limit.",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": [],
+      "expectedMove": "AGREE_WITH_CAVEAT",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I like the idea, with one caveat: we won't have it ready before Friday's demo.",
+          "noteJa": "",
+          "translationJa": "その案はよいです。ひとつ条件があって、金曜のデモまでには用意できません。",
+          "whyJa": "定番です。I like the idea, with one caveat は、先に賛成してから限界を足します。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Good idea, but Friday's demo is too soon.",
+          "noteJa": "",
+          "translationJa": "よい案です。ただ、金曜のデモには早すぎます。",
+          "whyJa": "通例です。Good idea, but は、短い雑談で賛成と限界を並べます。"
+        }
+      ]
+    },
+    {
+      "id": "drill_life_01",
+      "situationJa": "ホテルの部屋がうるさい。別の部屋を頼みたい。",
+      "promptEn": "Ask for a quieter room.",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": [],
+      "expectedMove": "VENDOR_REQUEST",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I'm sorry, the room is quite noisy. Could we move to a quieter room?",
+          "noteJa": "",
+          "translationJa": "すみません、部屋がかなり騒がしいです。静かな部屋に移れますか？",
+          "whyJa": "定番です。I'm sorry のあと Could we move to で、苦情を依頼にします。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "This room is too noisy. Is there a quieter one?",
+          "noteJa": "",
+          "translationJa": "この部屋はうるさすぎます。静かな部屋はありますか？",
+          "whyJa": "通例です。too noisy のあと Is there で、空きを聞きます。"
+        }
+      ]
+    },
+    {
+      "id": "drill_life_02",
+      "situationJa": "薬局で、のどの痛みに買うものを聞きたい。",
+      "promptEn": "Ask for a recommendation.",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": [],
+      "expectedMove": "CLARIFY",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I have a sore throat. Could you recommend something I can buy here?",
+          "noteJa": "",
+          "translationJa": "のどが痛いです。ここで買えるものを勧めてもらえますか？",
+          "whyJa": "定番です。症状を一言で言ってから Could you recommend で、店の人に選びを頼みます。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "My throat hurts. What do people usually get for that?",
+          "noteJa": "",
+          "translationJa": "のどが痛いです。ふつう、何を買いますか？",
+          "whyJa": "通例です。What do people usually get は、正解を知らないときの聞き方です。"
+        }
+      ]
+    },
+    {
+      "id": "drill_priv_01",
+      "situationJa": "友だちは辛い店に行きたい。自分は辛くないものが食べたい。",
+      "promptEn": "Agree to go, and ask for a milder option.",
+      "lane": "PRIVATE",
+      "domainTags": [],
+      "expectedMove": "AGREE_WITH_CAVEAT",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I'm happy to go, with one caveat: could we pick a place that also has mild dishes?",
+          "noteJa": "",
+          "translationJa": "行くのはうれしいです。ひとつ条件があって、辛くない料理もある店にできますか？",
+          "whyJa": "定番です。I'm happy to go, with one caveat は、誘いを受けてから条件を足します。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "Spicy is fine for you. I need one mild dish on the menu.",
+          "noteJa": "",
+          "translationJa": "あなたが辛いのはよいです。メニューに辛くない料理がひとつ必要です。",
+          "whyJa": "通例です。fine for you で相手の好みを残し、自分の条件を分けます。"
+        }
+      ]
+    },
+    {
+      "id": "drill_priv_02",
+      "situationJa": "友だちに、週末何をしていたか聞かれた。趣味を短く話して、聞き返す。",
+      "promptEn": "Share a hobby, then ask back.",
+      "lane": "PRIVATE",
+      "domainTags": [],
+      "expectedMove": "CLARIFY",
+      "modelAnswers": [
+        {
+          "politeness": "High",
+          "english": "I spent Sunday in the kitchen trying a new recipe. Have you cooked anything lately?",
+          "noteJa": "",
+          "translationJa": "日曜は台所で、新しいレシピを試していました。最近、何か作りましたか？",
+          "whyJa": "定番です。自分の話を一文で終えて Have you で返すと、雑談が続きやすくなります。"
+        },
+        {
+          "politeness": "Neutral",
+          "english": "I cooked on Sunday. What did you do?",
+          "noteJa": "",
+          "translationJa": "日曜は料理をしていました。あなたは何をしていましたか？",
+          "whyJa": "通例です。What did you do は、相手に順番を渡す短い聞き返しです。"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc_std_oppose",
+      "title": "Standards WG: constructive objection",
+      "situationJa": "標準化WGで競合寄稿の必須化提案が出ている。",
+      "userStanceJa": "相互運用データ不足を理由に建設的に反対する。",
+      "persona": "WG chair (native English)",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "openingLineEn": "We've heard the proposal to make Option B mandatory. Any comments before we move to straw poll?"
+    },
+    {
+      "id": "sc_tech_latency",
+      "title": "Tech sync: push back on latency",
+      "situationJa": "システム要件のレイテンシがMCU割込みとPHY遅延を無視している。",
+      "userStanceJa": "技術根拠を示して押し戻し、現実的な予算を提案する。",
+      "persona": "System architect from partner company",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "MCU",
+        "PHY"
+      ],
+      "openingLineEn": "We're targeting 10 ms end-to-end. Can your team commit to that?"
+    },
+    {
+      "id": "sc_conf_qa",
+      "title": "Conference Q&A surprise",
+      "situationJa": "学会発表後、想定外の手法比較を聞かれた。",
+      "userStanceJa": "60秒で誠実に答え、詳細は会後に回す。",
+      "persona": "Conference attendee asking a sharp question",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "SoC"
+      ],
+      "openingLineEn": "Why didn't you compare against a GPU-based baseline?"
+    },
+    {
+      "id": "sc_panel",
+      "title": "Panel: short comment",
+      "situationJa": "パネルで他発表者の主張に短くコメントを求められた。",
+      "userStanceJa": "賛同点と懸念を一つずつ述べる。",
+      "persona": "Panel moderator",
+      "lane": "CONFERENCE",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "openingLineEn": "What's your quick reaction to the previous speaker's claim on Adaptive AUTOSAR maturity?"
+    },
+    {
+      "id": "sc_vendor_mcu",
+      "title": "Vendor call: MCU constraints",
+      "situationJa": "MCUベンダにクロック制約・ERRATA・供給を確認する。",
+      "userStanceJa": "曖昧さを残さず文書回答を求める。",
+      "persona": "Vendor FAE",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "MCU",
+        "SoC"
+      ],
+      "openingLineEn": "Thanks for joining. What would you like to clarify about the AA silicon?"
+    },
+    {
+      "id": "sc_spec_phy",
+      "title": "Spec review: PHY datasheet",
+      "situationJa": "PHYデータシートの測定条件が不明で保証範囲が読めない。",
+      "userStanceJa": "条件を突き、保証可否を明確化させる。",
+      "persona": "Vendor applications engineer",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "PHY"
+      ],
+      "openingLineEn": "I can walk you through the datasheet. Where shall we start?"
+    },
+    {
+      "id": "sc_autosar_if",
+      "title": "AUTOSAR IF negotiation",
+      "situationJa": "BSWとComplex Driverの境界、RTE経由IFで対立している。",
+      "userStanceJa": "安全と保守性を軸に合意案を出す。",
+      "persona": "Platform software lead",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "openingLineEn": "We prefer keeping the Complex Driver thin. What's your proposal?"
+    },
+    {
+      "id": "sc_oem_proposal",
+      "title": "OEM tech proposal",
+      "situationJa": "OEMにV2X/MCU/SoC構成を提案する技術会議。",
+      "userStanceJa": "要件適合と差別化を明確に説明する。",
+      "persona": "OEM technical manager",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "MCU",
+        "SoC"
+      ],
+      "openingLineEn": "Walk me through why your proposed architecture fits our next platform."
+    },
+    {
+      "id": "sc_customer_objection",
+      "title": "Customer objection handling",
+      "situationJa": "顧客がコスト・成熟度・AUTOSAR適合を懸念している。",
+      "userStanceJa": "懸念を受け止め、根拠と代替で切り返す。",
+      "persona": "Customer architecture / purchasing stakeholder",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "openingLineEn": "Frankly, your proposal looks expensive and not mature enough for our SOP date."
+    },
+    {
+      "id": "sc_joint_review",
+      "title": "Joint review with customer",
+      "situationJa": "仕様ギャップが判明した共同レビュー。",
+      "userStanceJa": "ギャップを認め、代替案とマイルストーンを提示する。",
+      "persona": "Customer systems engineer",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "PHY"
+      ],
+      "openingLineEn": "There's a gap between our RF requirement and what you committed last month."
+    },
+    {
+      "id": "sc_vendor_autosar",
+      "title": "Vendor: AUTOSAR guidance request",
+      "situationJa": "ベンダにComplex Driverとセーフティマニュアルの案内を求める。",
+      "userStanceJa": "必要成果物と期限を明確に依頼する。",
+      "persona": "Vendor product manager",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "AUTOSAR"
+      ],
+      "openingLineEn": "What documentation do you still need from our side?"
+    },
+    {
+      "id": "sc_oem_poc",
+      "title": "OEM: close a PoC plan",
+      "situationJa": "OEMとの提案会議で次アクションが曖昧。",
+      "userStanceJa": "PoC範囲・成功基準・日程を合意して閉じる。",
+      "persona": "OEM project lead",
+      "lane": "OEM_CUSTOMER",
+      "domainTags": [
+        "SoC"
+      ],
+      "openingLineEn": "Interesting proposal. What exactly do you want us to decide today?"
+    },
+    {
+      "id": "sc_std_terminology",
+      "title": "Standards: terminology alignment",
+      "situationJa": "用語が既存ISOとずれているドラフト議論。",
+      "userStanceJa": "定義の揃え方を提案する。",
+      "persona": "Document editor",
+      "lane": "STANDARDIZATION",
+      "domainTags": [],
+      "openingLineEn": "Some members flagged inconsistent terminology. How should we resolve it?"
+    },
+    {
+      "id": "sc_tech_thermal",
+      "title": "Tech sync: SoC thermal",
+      "situationJa": "ピーク負荷時の熱で性能低下が懸念されている。",
+      "userStanceJa": "測定条件を確認し、緩和策を提案する。",
+      "persona": "Hardware lead",
+      "lane": "TECHNICAL_MEETING",
+      "domainTags": [
+        "SoC"
+      ],
+      "openingLineEn": "We're seeing thermal throttle in soak tests. What's your mitigation?"
+    },
+    {
+      "id": "sc_vendor_supply",
+      "title": "Vendor: supply commitment",
+      "situationJa": "量産供給のリードタイムが不透明。",
+      "userStanceJa": "確約と代替プランを引き出す。",
+      "persona": "Vendor FAE / supply chain contact",
+      "lane": "VENDOR_SPEC",
+      "domainTags": [
+        "SoC",
+        "PHY"
+      ],
+      "openingLineEn": "Lead times are fluid right now. What commitment do you need from us?"
+    },
+    {
+      "id": "sc_work_lunch",
+      "title": "昼ごはんの相談",
+      "situationJa": "隣の席の同僚が、今日の昼を一緒にどうするか聞いている。",
+      "userStanceJa": "近くの店で済ませたい。午後の作業の話は短くする。",
+      "persona": "teammate",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": [],
+      "openingLineEn": "Hey, are you free for lunch? I was thinking of the place downstairs."
+    },
+    {
+      "id": "sc_work_blocked",
+      "title": "詰まりを相談",
+      "situationJa": "同僚がビルドエラーで止まっていて、助けを求めている。",
+      "userStanceJa": "今は15分だけ見られる。続きは午後にする。",
+      "persona": "teammate",
+      "lane": "WORKPLACE_DAILY",
+      "domainTags": [],
+      "openingLineEn": "Sorry to jump in. The build has been failing since this morning. Do you know this error?"
+    },
+    {
+      "id": "sc_life_cafe",
+      "title": "カフェで注文",
+      "situationJa": "海外のカフェで、店員が注文を聞いている。",
+      "userStanceJa": "温かいコーヒーがよい。甘いものは少なめがよい。",
+      "persona": "barista",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": [],
+      "openingLineEn": "Hi, what can I get started for you?"
+    },
+    {
+      "id": "sc_life_landlord",
+      "title": "部屋の不具合",
+      "situationJa": "大家に、暖房が動かないことを伝える。",
+      "userStanceJa": "今夜は寒い。できるだけ今日見てもらいたい。",
+      "persona": "landlord",
+      "lane": "OVERSEAS_LIFE",
+      "domainTags": [],
+      "openingLineEn": "Hi, you said there was a problem with the apartment?"
+    },
+    {
+      "id": "sc_priv_weekend",
+      "title": "週末の予定",
+      "situationJa": "友だちが週末の予定を聞いて、一緒に出かけたがっている。",
+      "userStanceJa": "土曜の午前は予定がある。午後か日曜なら行きたい。",
+      "persona": "friend",
+      "lane": "PRIVATE",
+      "domainTags": [],
+      "openingLineEn": "Any plans this weekend? I want to get out of the city."
+    },
+    {
+      "id": "sc_priv_hobby",
+      "title": "趣味の話",
+      "situationJa": "仕事のあとに、同僚が趣味の話を振ってきた。",
+      "userStanceJa": "写真が趣味。上手に見せようとせず、気軽に話す。",
+      "persona": "colleague",
+      "lane": "PRIVATE",
+      "domainTags": [],
+      "openingLineEn": "What do you do when you're not working? I started running again."
+    }
+  ]
+}
